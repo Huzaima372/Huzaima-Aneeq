@@ -1,0 +1,65 @@
+{
+  "name": "Huzaima Aneeq",
+  "initials": "HA",
+  "roles": [
+    "Machine Learning Engineer",
+    "AI Engineer",
+    "Computer Vision Engineer",
+    "Deep Learning Engineer",
+    "LLM Engineer",
+    "RAG Developer"
+  ],
+  "tagline": "Building diagnostic, retrieval and vision systems that ship — not just notebooks.",
+  "summary": "Machine Learning Engineer with 3 internships and 3 publicly deployed AI applications. Proficient in Python, TensorFlow, Scikit-learn, and end-to-end ML pipeline development. Holds 12 certifications and completions, including the DeepLearning.AI TensorFlow Developer certificate. Final-year Computer Science student at University of Narowal (graduating 2026), with a proven ability to deliver production-ready deep learning and predictive modeling solutions.",
+  "email": "huzaimaaneeq335@gmail.com",
+  "phone": "+92 331 6947187",
+  "location": "Lahore, Pakistan",
+  "resumeFile": "/resume/Huzaima_Aneeq_CV.pdf",
+  "education": [
+    {
+      "degree": "BS Computer Science",
+      "institution": "University of Narowal",
+      "location": "Narowal, Punjab, Pakistan",
+      "period": "2022 \u2013 2026 (Expected)",
+      "detail": "Relevant coursework: Data Structures, Algorithms, Object-Oriented Programming, Database Systems, Machine Learning."
+    },
+    {
+      "degree": "FSc Pre-Engineering",
+      "institution": "Punjab Group of Colleges, Zafarwal Campus",
+      "location": "Zafarwal, Punjab, Pakistan",
+      "period": "2020 \u2013 2022",
+      "detail": ""
+    }
+  ],
+  "researchInterests": [
+    {
+      "title": "Machine Learning & Deep Learning",
+      "detail": "Supervised and unsupervised learning algorithms, neural network architectures, model optimization and generalization techniques for real-world prediction tasks."
+    },
+    {
+      "title": "Computer Vision & Medical Imaging",
+      "detail": "CNNs, transfer learning (ResNet, VGG) and AI-assisted diagnosis for healthcare applications including disease detection from medical scans and imagery."
+    },
+    {
+      "title": "NLP & Retrieval-Augmented Generation",
+      "detail": "Large language models, document retrieval systems, vector databases (FAISS) and context-grounded question answering with LangChain and transformer models."
+    },
+    {
+      "title": "AI for Social Good & Disaster Response",
+      "detail": "Applying machine learning to emergency prioritization, satellite damage assessment and healthcare accessibility in resource-constrained environments."
+    },
+    {
+      "title": "MLOps & Model Deployment",
+      "detail": "End-to-end ML pipeline development, model serving via Hugging Face Spaces and Gradio, inference optimization and reproducible experiment workflows."
+    },
+    {
+      "title": "Intelligent Systems & Decision Automation",
+      "detail": "Autonomous decision-making systems, reinforcement learning foundations, and AI in intelligent transportation and customer behavior modeling."
+    }
+  ],
+  "languages": [
+    { "name": "English", "level": "Fluent" },
+    { "name": "Urdu", "level": "Native" },
+    { "name": "Punjabi", "level": "Native (Speaking)" }
+  ]
+}

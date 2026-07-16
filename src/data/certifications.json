@@ -1,0 +1,98 @@
+[
+  {
+    "type": "internship",
+    "title": "Software Engineering Internship Certificate",
+    "issuer": "Arch Technology",
+    "year": "2025",
+    "image": "/certificates/Arch_Technology_Completion_Certificate.jpg",
+    "pdf": null
+  },
+  {
+    "type": "internship",
+    "title": "Internship Completion Certificate",
+    "issuer": "Developer Hub Corporation",
+    "year": "2025",
+    "image": "/certificates/DHC_Certificate_.jpg",
+    "pdf": null
+  },
+  {
+    "type": "internship",
+    "title": "AI / ML Internship Certificate",
+    "issuer": "Elevvo Pathways",
+    "year": "2025",
+    "image": "/certificates/ELEVVO_Completion_Certificate.jpg",
+    "pdf": null
+  },
+  {
+    "type": "course",
+    "title": "DeepLearning.AI TensorFlow Developer Certificate",
+    "issuer": "DeepLearning.AI / Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_3Z7HPIGJLOFE.jpg",
+    "pdf": "/certificates/pdf/Coursera_3Z7HPIGJLOFE.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Machine Learning with Python Certificate",
+    "issuer": "IBM / Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_902NR9R335G4.jpg",
+    "pdf": "/certificates/pdf/Coursera_902NR9R335G4.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Get Started with Python",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_9V2X5N63LVKO.jpg",
+    "pdf": "/certificates/pdf/Coursera_9V2X5N63LVKO.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_CEKCYKG47JRB.jpg",
+    "pdf": "/certificates/pdf/Coursera_CEKCYKG47JRB.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_CR8CQN8YL4MF.jpg",
+    "pdf": "/certificates/pdf/Coursera_CR8CQN8YL4MF.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_M84GWNGXR9D7.jpg",
+    "pdf": "/certificates/pdf/Coursera_M84GWNGXR9D7.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_NU1DXWFKBAYO.jpg",
+    "pdf": "/certificates/pdf/Coursera_NU1DXWFKBAYO.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_TIWO8X4YRCGZ.jpg",
+    "pdf": "/certificates/pdf/Coursera_TIWO8X4YRCGZ.pdf"
+  },
+  {
+    "type": "course",
+    "title": "Coursera Certificate of Completion",
+    "issuer": "Coursera",
+    "year": "2025",
+    "image": "/certificates/Coursera_XUIU22M8OOE2.jpg",
+    "pdf": "/certificates/pdf/Coursera_XUIU22M8OOE2.pdf"
+  }
+]

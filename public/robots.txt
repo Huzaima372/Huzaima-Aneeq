@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://huzaima372.github.io/personal%20portfolio/sitemap.xml

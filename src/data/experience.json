@@ -1,0 +1,40 @@
+[
+  {
+    "company": "Developer Hub Corporation",
+    "role": "Machine Learning Intern",
+    "period": "2025",
+    "location": "Remote",
+    "points": [
+      "Engineered 2 end-to-end deep learning applications in Python and TensorFlow, collaborating within a 5+ person engineering team.",
+      "Tested and iterated on 3+ neural network architectures, tuning hyperparameters to optimize model accuracy and generalization.",
+      "Delivered 4 healthcare deep learning applications across 3 weeks: disease prediction (Logistic Regression + Random Forest on UCI Heart Disease), cancer detection (CNN + VGG16 Transfer Learning), skin cancer classification (ResNet50), and pneumonia detection from chest X-rays (CNN).",
+      "Applied Transfer Learning with ResNet50 and VGG16 on medical image datasets from Kaggle; evaluated models using accuracy, loss curves, ROC and AUC metrics."
+    ],
+    "projects": ["Human Eye Disease Prediction", "Face Mask Detection", "Kidney CT Disease Detection"],
+    "certificateImage": "/certificates/DHC_Certificate_.jpg"
+  },
+  {
+    "company": "Arch Technology",
+    "role": "AI/ML Intern",
+    "period": "2025",
+    "location": "Remote",
+    "points": [
+      "Accelerated data pipeline throughput by 30% by refactoring preprocessing workflows in Pandas and NumPy for 2 active AI projects.",
+      "Resolved model underfitting across 2 classification tasks by applying cross-validation and regularization techniques in Scikit-learn."
+    ],
+    "projects": ["Human Eye Disease Prediction", "Kidney CT Disease Detection", "Face Mask Detection"],
+    "certificateImage": "/certificates/Arch_Technology_Completion_Certificate.jpg"
+  },
+  {
+    "company": "Elevvo Pathways",
+    "role": "Technical Intern",
+    "period": "2025",
+    "location": "Remote",
+    "points": [
+      "Executed 10 machine learning training modules and applied skills to 2 data analysis projects, progressing from fundamentals to model deployment.",
+      "Summarized findings from datasets of 1,000+ records into performance reports, supporting team decisions on model selection and evaluation criteria."
+    ],
+    "projects": ["Student Score Prediction", "Movie Recommendation System", "Email Spam Detection", "Walmart Sales Forecasting"],
+    "certificateImage": "/certificates/ELEVVO_Completion_Certificate.jpg"
+  }
+]

@@ -1,0 +1,418 @@
+[
+  {
+    "slug": "human-eye-disease-prediction",
+    "title": "Human Eye Disease Prediction",
+    "category": "Computer Vision",
+    "year": "2025",
+    "status": "Deployed",
+    "featured": true,
+    "description": "TensorFlow CNN classifier that detects 4+ retinal diseases from medical images, achieving 90%+ validation accuracy.",
+    "techs": [
+      "TensorFlow",
+      "CNN",
+      "Deep Learning",
+      "Python"
+    ],
+    "highlights": [
+      "Spearheaded development of a TensorFlow CNN classifier to detect 4+ retinal diseases from medical images, achieving 90%+ validation accuracy.",
+      "Constructed a feature extraction and model inference pipeline that reduced per-image prediction time to under 2 seconds.",
+      "Launched the solution publicly on Hugging Face Spaces, generating real-time diagnostic predictions at zero infrastructure cost."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "face-mask-detection",
+    "title": "Face Mask Detection",
+    "category": "Computer Vision",
+    "year": "2026",
+    "status": "Deployed",
+    "featured": false,
+    "description": "Transfer-learning face mask classifier trained on 2,000+ images, attaining 95%+ test accuracy.",
+    "techs": [
+      "TensorFlow",
+      "Transfer Learning",
+      "Computer Vision"
+    ],
+    "highlights": [
+      "Delivered a Transfer Learning-based face mask classifier trained on 2,000+ images, attaining 95%+ test accuracy across masked and unmasked classes.",
+      "Streamlined image normalization, augmentation and face detection into a single inference pipeline processing inputs in under 1 second.",
+      "Published the model on Hugging Face Spaces, providing open public access to real-time mask detection for 2 image input modes."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": ""
+    }
+  },
+  {
+    "slug": "kidney-ct-disease-detection",
+    "title": "Kidney CT Disease Detection",
+    "category": "Computer Vision",
+    "year": "2025",
+    "status": "Internship Project",
+    "featured": false,
+    "description": "CNN-based classifier for kidney CT scan abnormality detection, built during the Developer Hub Corporation and Arch Technology internships.",
+    "techs": [
+      "CNN",
+      "Transfer Learning",
+      "Medical Imaging",
+      "TensorFlow"
+    ],
+    "highlights": [
+      "Applied CNN and transfer-learning architectures (ResNet50 / VGG16) to kidney CT scan classification as part of a 4-application healthcare deep learning internship track.",
+      "Worked with medical imaging datasets from Kaggle, evaluating models on accuracy, loss curves, ROC and AUC."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "ai-chatbot-rag",
+    "title": "AI Chatbot with RAG",
+    "category": "NLP & LLM",
+    "year": "2026",
+    "status": "Deployed",
+    "featured": true,
+    "description": "Retrieval-Augmented Generation chatbot answering questions strictly from a source document, powered by FLAN-T5, FAISS and LangChain.",
+    "techs": [
+      "LangChain",
+      "FAISS",
+      "Gradio",
+      "RAG",
+      "Sentence Transformers"
+    ],
+    "highlights": [
+      "Built a RAG chatbot using FLAN-T5 (google/flan-t5-base) as the LLM, FAISS as the vector store, and sentence-transformers/all-MiniLM-L6-v2 for document embeddings.",
+      "Orchestrated the full inference pipeline with LangChain (PromptTemplate, RunnablePassthrough, HuggingFacePipeline), restricting answers strictly to retrieved context.",
+      "Deployed the Gradio interface publicly on Hugging Face Spaces, enabling zero-infrastructure Q&A over “Python for Data Analysis” by Wes McKinney."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "ai-disaster-response",
+    "title": "AI Disaster Response Prioritization",
+    "category": "NLP & LLM",
+    "year": "2026",
+    "status": "Deployed",
+    "featured": true,
+    "description": "Dual-model system combining satellite damage detection (CNN) with tweet urgency classification (TF-IDF + Logistic Regression) to prioritize emergency response.",
+    "techs": [
+      "CNN",
+      "NLP",
+      "Logistic Regression",
+      "Gradio"
+    ],
+    "highlights": [
+      "Developed a dual-model disaster response system combining a CNN (98.1 MB satellite damage detection model) and a TF-IDF + Logistic Regression tweet urgency classifier.",
+      "Integrated satellite image analysis with social media text classification for unified situational awareness for first responders.",
+      "Shipped a 129 MB production-grade Gradio application on Hugging Face Spaces including demo video, interface screenshots and pre-trained model artifacts."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": ""
+    }
+  },
+  {
+    "slug": "rfm-customer-clustering",
+    "title": "RFM-Based Customer Clustering",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Deployed",
+    "featured": false,
+    "description": "Unsupervised segmentation of customers by Recency, Frequency and Monetary value using K-Means.",
+    "techs": [
+      "K-Means",
+      "Unsupervised Learning",
+      "Python"
+    ],
+    "highlights": [
+      "Built an unsupervised ML application segmenting customers by RFM metrics using K-Means clustering to identify high-value vs at-risk segments.",
+      "Deployed as an interactive Gradio app on Hugging Face Spaces enabling real-time cluster analysis and behavior visualization."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "telco-churn-prediction",
+    "title": "Telco Customer Churn Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "Churn prediction system comparing Logistic Regression and Random Forest across 7,000+ customer records.",
+    "techs": [
+      "Scikit-learn",
+      "Logistic Regression",
+      "Random Forest"
+    ],
+    "highlights": [
+      "Produced a churn prediction system comparing Logistic Regression and Random Forest models across 7,000+ customer records.",
+      "Automated a feature-engineering and grid-search hyperparameter tuning workflow, boosting F1-score by 8% over baseline.",
+      "Identified the top 3 churn predictors via confusion matrix and feature-importance analysis."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "walmart-sales-forecasting",
+    "title": "Walmart Sales Forecasting",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "Weekly sales forecasting with contextual features (holidays, fuel price, store type) using Linear Regression and XGBoost.",
+    "techs": [
+      "XGBoost",
+      "Time-Series",
+      "Python"
+    ],
+    "highlights": [
+      "Forecasted weekly Walmart store sales using contextual features with Linear Regression and XGBoost; XGBoost achieved superior performance.",
+      "Conducted full EDA with feature-importance analysis and documented findings in a structured project report."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "movie-recommendation-system",
+    "title": "Movie Recommendation System",
+    "category": "Machine Learning",
+    "year": "2026",
+    "status": "Deployed",
+    "featured": false,
+    "description": "Personalized recommendation engine using User-Based and Item-Based Collaborative Filtering on the MovieLens dataset.",
+    "techs": [
+      "Collaborative Filtering",
+      "Scikit-learn",
+      "Python"
+    ],
+    "highlights": [
+      "Designed a personalized recommendation engine evaluated with Precision@K on the MovieLens dataset.",
+      "Deployed the interactive recommendation interface on Hugging Face Spaces and published source code on GitHub."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "email-spam-classification",
+    "title": "Email Spam Classification",
+    "category": "NLP & LLM",
+    "year": "2025",
+    "status": "Deployed",
+    "featured": false,
+    "description": "Binary text classifier detecting spam emails with TF-IDF vectorization and Naive Bayes / Logistic Regression.",
+    "techs": [
+      "NLP",
+      "TF-IDF",
+      "Scikit-learn"
+    ],
+    "highlights": [
+      "Built a binary text classifier using TF-IDF vectorization and Naive Bayes / Logistic Regression on a labeled ham/spam corpus.",
+      "Deployed an interactive Gradio interface on Hugging Face Spaces for real-time classification with confidence scores."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "heart-disease-prediction",
+    "title": "Heart Disease Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Deployed",
+    "featured": false,
+    "description": "Logistic Regression classifier predicting cardiac disease risk from the UCI Heart Disease dataset.",
+    "techs": [
+      "Logistic Regression",
+      "Scikit-learn"
+    ],
+    "highlights": [
+      "Trained a Logistic Regression classifier on the UCI Heart Disease Dataset with feature selection.",
+      "Deployed as a public Gradio app for interactive patient risk scoring based on 13 clinical input features."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huggingface.co/huzaima372",
+      "video": "https://drive.google.com/drive/folders/1HwId8lisjaWeG4Pku4Y3OKvXYi2LJsgi?usp=sharing"
+    }
+  },
+  {
+    "slug": "house-price-prediction",
+    "title": "House Price Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "Linear Regression model predicting house prices from the California Housing Dataset.",
+    "techs": [
+      "Linear Regression",
+      "Scikit-learn"
+    ],
+    "highlights": [
+      "Trained a Linear Regression model on the California Housing Dataset using income, rooms, population and geolocation features.",
+      "Produced correlation heatmaps and actual-vs-predicted scatter plots; evaluated with MAE and R²."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "diabetes-prediction",
+    "title": "Diabetes Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "SVM classifier on the PIMA Indian Diabetes dataset with interactive risk prediction.",
+    "techs": [
+      "SVM",
+      "Scikit-learn"
+    ],
+    "highlights": [
+      "Implemented an SVM (linear kernel) classifier with StandardScaler normalization and stratified train-test split.",
+      "Enabled interactive patient risk prediction via user-input medical attributes with real-time output."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "pakistan-students-marks-prediction",
+    "title": "Pakistan Students Marks Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "Linear Regression model predicting exam scores from a locally curated Pakistani student dataset.",
+    "techs": [
+      "Linear Regression",
+      "Pandas"
+    ],
+    "highlights": [
+      "Built a Linear Regression model on study-hours and midterm-marks data to predict final exam scores.",
+      "Visualized regression and residual plots to provide actionable academic guidance."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "student-score-prediction",
+    "title": "Student Score Prediction",
+    "category": "Machine Learning",
+    "year": "2025",
+    "status": "Completed",
+    "featured": false,
+    "description": "Comparison of Linear vs Polynomial Regression on Kaggle student-performance data.",
+    "techs": [
+      "Polynomial Regression",
+      "Scikit-learn"
+    ],
+    "highlights": [
+      "Compared Linear vs Polynomial Regression; Polynomial Regression outperformed the linear baseline with lower RMSE and higher R².",
+      "Documented model-selection rationale with learning curves and degree-vs-error plots."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "personal-portfolio-v1",
+    "title": "Personal Portfolio (v1)",
+    "category": "Web Development",
+    "year": "2024",
+    "status": "Completed",
+    "featured": false,
+    "description": "Responsive personal portfolio built with HTML5, CSS3, JavaScript and Bootstrap, hosted on GitHub Pages.",
+    "techs": [
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "Bootstrap"
+    ],
+    "highlights": [
+      "Designed and deployed a responsive personal portfolio showcasing projects, skills and contact information."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "https://huzaima372.github.io/personal%20portfolio/",
+      "video": ""
+    }
+  },
+  {
+    "slug": "linkedin-clone",
+    "title": "LinkedIn Clone",
+    "category": "Web Development",
+    "year": "2024",
+    "status": "Completed",
+    "featured": false,
+    "description": "Pixel-accurate front-end recreation of the LinkedIn interface.",
+    "techs": [
+      "HTML",
+      "CSS"
+    ],
+    "highlights": [
+      "Re-created the LinkedIn web interface with pixel-accurate layout, demonstrating responsive grid systems and UI structuring."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  },
+  {
+    "slug": "clickup-badam-clones",
+    "title": "ClickUp & Badam Agency Clones",
+    "category": "Web Development",
+    "year": "2024",
+    "status": "Completed",
+    "featured": false,
+    "description": "Full-page front-end clones of the ClickUp and Badam Agency marketing sites.",
+    "techs": [
+      "Bootstrap",
+      "Flexbox/Grid",
+      "CSS Animation"
+    ],
+    "highlights": [
+      "Built full-page front-end clones applying Bootstrap components, Flexbox/Grid layouts and custom CSS animations for polished UI fidelity."
+    ],
+    "links": {
+      "github": "https://github.com/huzaima372",
+      "demo": "",
+      "video": ""
+    }
+  }
+]

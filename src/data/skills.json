@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Programming",
+    "items": [
+      { "name": "Python", "icon": "SiPython", "level": 92 },
+      { "name": "JavaScript", "icon": "SiJavascript", "level": 70 },
+      { "name": "C++", "icon": "SiCplusplus", "level": 65 },
+      { "name": "SQL", "icon": "SiPostgresql", "level": 68 }
+    ]
+  },
+  {
+    "category": "Data & ML Libraries",
+    "items": [
+      { "name": "NumPy", "icon": "SiNumpy", "level": 88 },
+      { "name": "Pandas", "icon": "SiPandas", "level": 88 },
+      { "name": "Matplotlib", "icon": "SiPlotly", "level": 80 },
+      { "name": "Scikit-learn", "icon": "SiScikitlearn", "level": 90 }
+    ]
+  },
+  {
+    "category": "Deep Learning & Vision",
+    "items": [
+      { "name": "TensorFlow", "icon": "SiTensorflow", "level": 90 },
+      { "name": "Keras", "icon": "SiKeras", "level": 85 },
+      { "name": "PyTorch", "icon": "SiPytorch", "level": 65 },
+      { "name": "OpenCV", "icon": "SiOpencv", "level": 70 },
+      { "name": "CNN / Transfer Learning", "icon": "TbBrain", "level": 88 }
+    ]
+  },
+  {
+    "category": "LLM & GenAI",
+    "items": [
+      { "name": "LangChain", "icon": "TbRoute", "level": 78 },
+      { "name": "Transformers", "icon": "SiHuggingface", "level": 80 },
+      { "name": "Sentence Transformers", "icon": "TbVectorTriangle", "level": 75 },
+      { "name": "FAISS / Vector DBs", "icon": "TbDatabase", "level": 78 },
+      { "name": "RAG", "icon": "TbBrandOpenai", "level": 82 },
+      { "name": "Prompt Engineering", "icon": "TbMessageCode", "level": 80 }
+    ]
+  },
+  {
+    "category": "Backend & Deployment",
+    "items": [
+      { "name": "FastAPI", "icon": "SiFastapi", "level": 65 },
+      { "name": "Flask", "icon": "SiFlask", "level": 68 },
+      { "name": "Gradio", "icon": "TbApps", "level": 85 },
+      { "name": "Streamlit", "icon": "SiStreamlit", "level": 70 },
+      { "name": "Hugging Face Spaces", "icon": "SiHuggingface", "level": 88 },
+      { "name": "Docker", "icon": "SiDocker", "level": 55 }
+    ]
+  },
+  {
+    "category": "Tools & Platforms",
+    "items": [
+      { "name": "React", "icon": "SiReact", "level": 62 },
+      { "name": "Git & GitHub", "icon": "SiGit", "level": 85 },
+      { "name": "Linux", "icon": "SiLinux", "level": 60 },
+      { "name": "Google Colab", "icon": "SiGooglecolab", "level": 88 },
+      { "name": "Jupyter", "icon": "SiJupyter", "level": 90 }
+    ]
+  }
+]
