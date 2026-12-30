@@ -297,6 +297,8 @@ export default function Home() {
         </h2>
         <p className="max-w-xl mx-auto mb-8" style={{ color: 'var(--text-muted)' }}>
           I'm always open to discussing ML/AI engineering roles, freelance builds, or research collaboration.
+          {' '}For recent work, visit <a className="underline underline-offset-4" href="https://huzaima.aneeqorax.site/">my current portfolio</a>.
+          {' '}For a business website or automation project, explore <a className="underline underline-offset-4" href="https://aneeqorax.site/">ANEEQORAX</a>.
         </p>
         <Button to="/contact" variant="primary" icon={TbMail}>Get in touch</Button>
       </section>
