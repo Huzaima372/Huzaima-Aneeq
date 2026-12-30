@@ -2,6 +2,9 @@
 
 A production-ready, frontend-only React portfolio for an AI/ML engineer. Dark + light theme, JSON-driven content, animated neural-network visuals instead of stock imagery, and auto-loading certificate/achievement galleries.
 
+For recent work, visit [Huzaima Aneeq’s current portfolio](https://huzaima.aneeqorax.site/).
+For project enquiries and studio services, see [ANEEQORAX](https://aneeqorax.site/).
+
 ## Stack
 
 React 19 · Vite · React Router · Framer Motion · Tailwind CSS v4 · React Icons · React Helmet Async · React Markdown · React Type Animation
